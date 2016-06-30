@@ -1,1 +1,2 @@
-Welcome to the NEDUM wiki!
+NEDUM Socioeconomic urban expansion mode# l
+
