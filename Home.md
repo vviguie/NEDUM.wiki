@@ -1,8 +1,8 @@
 # NEDUM Socioeconomic urban expansion model
 
-## Project webpage
-[model webpage on CIRED website](http://www.rgte.centre-cired.fr/Rubrique-de-services/Archive-Equipe/Vincent-Viguie/article/NEDUM-2D-model?lang=fr)
+See [here](http://www.rgte.centre-cired.fr/Rubrique-de-services/Archive-Equipe/Vincent-Viguie/article/NEDUM-2D-model?lang=fr) the model webpage on CIRED website.
 
+Here is 
 ## Aim of the model
 
 
