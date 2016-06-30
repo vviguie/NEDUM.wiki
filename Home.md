@@ -8,5 +8,9 @@ More precisely, NEDUM-2D simulates the spatial distribution of land and real est
 
 Three main mechanisms drive the model. First, we suppose that households choose their accommodation location and size by making a trade-off between the time and money they spend for transport (i.e. to commute to their jobs) and the real estate price level (or, equivalently, between the proximity to the city center and the housing surface they can afford).
 Second, real estate developers choose to build more or less housing (i.e. larger or smaller building) at a specific location, depending on the local level of real estate prices. When these prices are low, developers tend to build low density buildings, and when these prices are high, they tend to build high density buildings. 
+Third, we suppose that various city characteristics do not change and adjust at the same speed. For instance, rents can change very quickly, whereas buildings characteritsics evolve over a much longer timescale. Building depreciation is also very slow, leading to path dependency and lock-ins in city evolution.
+Using these mechanisms, it is possible to determine the structure of the city from information on population size, households’ income, transport network location, building construction costs and developers behavior parameters.
+This model has been first calibrated on Paris urban area (Viguié et Hallegatte 2012). A validation of the model over the 1900–2010 period shows that the model reproduces the available data on the city’s evolution fairly faithfully, suggesting that the model captures the main determinants of city shape evolution. It also well reproduces the spatial distribution of dwelling size, population density, and rents in the urban area (Viguié, Hallegatte, et Rozenberg 2011; Viguié 2012, see also Project deliverables)
+
 
 
