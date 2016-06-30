@@ -21,3 +21,21 @@ option = choice_options;
 t=[0:5:50];
 param.year_begin=1975;`  
 loads parameters, simulation options, simulation starting date (`param.year_begin`) and simylation timespan (variable `t`, in years since the starting date `param.year_begin`)
+
+### importation of data
+`macro=import_data_1_2(param,option,t);
+grille=create_grid_PARIS(option);
+land=import_coeff_land_PARIS3(grille,param);
+poly=import_emploi5_carrebis(grille,param);`  
+Imports data for the simulation
+
+`data_courbe=data_polycentrisme_rapide_new2(option.groupe_ville,grille.dist);`  
+imports data used only to compare simulation to reality (data not used in the simulation itself)
+
+`carto2=@(x) scatter(grille.coord_horiz,grille.coord_vert,20,x,'.');
+carto3=@(x) scatter3(grille.coord_horiz,grille.coord_vert,x,20,x,'.');`  
+definition of 2 functions useful to see the results as maps
+
+`t_trafic=[t(1):5:t(length(t))];
+trans=charges_temps_polycentrique_PARIS_lvmt_1_6(option,grille,macro,param,poly,t_trafic,'2');`
+Computation of transport generalized cost.
