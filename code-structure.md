@@ -23,3 +23,15 @@ Contains scripts used to analyze the simulation results.
 ### "ZZ_external" folder
 Contains scripts not written for the project.
 
+## Variables
+Most variables in a simulation are stored within [structures](http://fr.mathworks.com/help/matlab/structures.html). Here is a list of the main ones.
+
+* param parameters of the simulation (e.g. utility function coefficients etc.)
+* option options of the simulation (choice of solver etc.)
+* macro external data used to run a simulation: population, income etc.
+* grille
+* land 
+* poly
+* data_courbe
+* trans
+
