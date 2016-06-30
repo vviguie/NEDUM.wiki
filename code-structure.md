@@ -26,12 +26,14 @@ Contains scripts not written for the project.
 ## Variables
 Most variables in a simulation are stored within [structures](http://fr.mathworks.com/help/matlab/structures.html). Here is a list of the main ones.
 
-* param parameters of the simulation (e.g. utility function coefficients etc.)
-* option options of the simulation (choice of solver etc.)
-* macro external data used to run a simulation: population, income etc.
-* grille
-* land 
-* poly
-* data_courbe
-* trans
+* **param** parameters of the simulation (e.g. utility function coefficients etc.)
+* **option** options of the simulation (choice of solver etc.)
+* **macro** external data used to run a simulation: population, income etc.
+* **grille** the simulation grid
+* **land** everything related to land use 
+* **poly** everything related to job locations
+* **data_courbe** data used to draw graphs (not used in a simulation, just to compare a simulation to actual data)
+* **trans** everything related to transport
+* **etat_initial** result of a static simulation
+* **stat_initiales**
 
