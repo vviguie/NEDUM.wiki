@@ -35,5 +35,6 @@ Most variables in a simulation are stored within [structures](http://fr.mathwork
 * **data_courbe** data used to draw graphs (not used in a simulation, just to compare a simulation to actual data)
 * **trans** everything related to transport
 * **etat_initial** result of a static simulation
+ * iuhk
 * **stat_initiales**
 
