@@ -24,6 +24,16 @@ Contains scripts used to analyze the simulation results.
 Contains scripts not written for the project.
 
 ## Variables
+### General organization
+The grid is stored in an _horizontal vector_. Each variable which is described per gridcell is also an horizontal vector (e.g. population density in each gridcell).
+
+The job centers are stored in a _vertical vector_ and each variable described per job center is also stored as a vertical vector (e.g. number of jobs per job center).
+
+A variable with is described _per job center_ and _per grid cell_ (e.g. number of people commuting from each gridcell to each job center) is therefore stored as a matrix.
+
+Time evolution is described over the third dimension.
+
+### Variable list
 Most variables in a simulation are stored within [structures](http://fr.mathworks.com/help/matlab/structures.html). Here is a list of the main ones.
 
 * **param** parameters of the simulation (e.g. utility function coefficients etc.)
@@ -35,6 +45,10 @@ Most variables in a simulation are stored within [structures](http://fr.mathwork
 * **data_courbe** data used to draw graphs (not used in a simulation, just to compare a simulation to actual data)
 * **trans** everything related to transport
 * **etat_initial** result of a static simulation
- * iuhk
+ * `etat_initial.rent1` rents in the city (in €/m2/year)
+ * `etat_initial.hous1` flat size at each location (in m2)
+ * `etat_initial.housing1` Floor-area-ratio of buildings (in m2/km2)
+ * `etat_initial.people1` population density (in number of households/km2)
+ * `etat_initial.people_travaille` number of households living in each gridcell and working in each job center (this is a matrix)
 * **stat_initiales**
 
