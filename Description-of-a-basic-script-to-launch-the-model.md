@@ -37,5 +37,18 @@ carto3=@(x) scatter3(grille.coord_horiz,grille.coord_vert,x,20,x,'.');`
 definition of 2 functions useful to see the results as maps
 
 `t_trafic=[t(1):5:t(length(t))];
-trans=charges_temps_polycentrique_PARIS_lvmt_1_6(option,grille,macro,param,poly,t_trafic,'2');`
+trans=charges_temps_polycentrique_PARIS_lvmt_1_6(option,grille,macro,param,poly,t_trafic,'2');`  
 Computation of transport generalized cost.
+
+### initial state
+`if option.INIT_PERSO
+    load(sprintf('Ro_ici%d',param.year_begin))
+else
+    Ro_ici=0;
+end
+param.transaction_cost_equilibre=param.transaction_cost2006*indice_notaire(macro,param.annee_equilibre-param.year_begin)./indice_notaire(macro,param.annee_reference-param.year_begin);
+etat_initial=NEDUM_statique_polycentrique_clean(t(1),trans,option,land,grille,macro,param,poly,Ro_ici);`  
+The simulation itself
+
+`stat_initiales=compute_stat_initiales_polycentrique(trans,land,grille,macro,param,option,etat_initial,t(1));`  
+analysis of the simulation
