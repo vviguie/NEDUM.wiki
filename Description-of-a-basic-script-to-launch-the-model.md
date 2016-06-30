@@ -19,4 +19,5 @@ param=choice_param;
 %options du code
 option = choice_options;
 t=[0:5:50];
-param.year_begin=1975;` loads parameters, simulation options, simulation starting date (`param.year_begin`) and simylation timespan (variable `t`, in years since the starting date `param.year_begin`)
+param.year_begin=1975;`  
+loads parameters, simulation options, simulation starting date (`param.year_begin`) and simylation timespan (variable `t`, in years since the starting date `param.year_begin`)
