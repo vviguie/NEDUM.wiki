@@ -5,12 +5,14 @@ Here is a short description of a basic script to launch the model
 clc;
 close all;
 tic();
-disp ('****************  Modele de ville: ****************');`   initializes Matlab
+disp ('****************  Modele de ville: ****************');`  
+initializes Matlab
 
 `%charge les fonctions
 import_files;
 %definit le chemin vers les données
-pathou;`  loads functions and data
+pathou;`  
+loads functions and data
 
 `%options du code
 param=choice_param;
