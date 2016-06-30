@@ -1,5 +1,5 @@
 ## Folders and files
-The code works as a library. Various scripts and functions are called by a main file (e.g. "script_essai") so that the model can run.
+The code works as a library. Various scripts and functions are called by a main file (e.g. "[script_essai](script_essai)") so that the model can run.
 ### main folder
 * script_essai : an example of a script which enables to run the model
 * import_files : stores the link to the code
