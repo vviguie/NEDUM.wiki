@@ -38,11 +38,18 @@ Most variables in a simulation are stored within [structures](http://fr.mathwork
 * **param** parameters of the simulation (e.g. utility function coefficients etc.)
 * **option** options of the simulation (choice of solver etc.)
 * **macro** external data used to run a simulation: population, income etc.
-* **grille** the simulation grid
+ * import "passe_france.txt" where `carbu_carbu`, `carbu_orange` represent for vehicle and transit, respectively.
+ * import "SCENARIA-PARIS1new.txt"
+ * import "notaires_france.txt"
+* **grille** the simulation grid. Define distance `grille.dist` from each node to center city.
+ * import "grill.txt"
 * **land** everything related to land use 
+ * import "grill.txt","121_et_aleas_paris.txt"
 * **poly** everything related to job locations
+ * import "emploi.txt",load "'data_lvmt2.mat"
 * **data_courbe** data used to draw graphs (not used in a simulation, just to compare a simulation to actual data)
 * **trans** everything related to transport
+ * import "emploi.txt"
 * **etat_initial** result of a static simulation
  * `etat_initial.rent1` rents in the city (in €/m2/year)
  * `etat_initial.hous1` flat size at each location (in m2)
